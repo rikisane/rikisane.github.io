@@ -12,7 +12,7 @@ labels:
   - Agile Project Management
 ---
 
-## Remember the Little Things
+## More Than Just a Website
 
 Jumping into ICS 314, I thought that the main takeaway from this course would be learning how to develop a website. Considering I had pretty much no prior experience with web development, I was cool with this, and seeing how I can now do that, I wasn't too far off with my assumption. However, now that it's the end of the semester, I feel as if some of the most valuable things I've learned are not so much about the website itself, but rather the process and habits it took to get there.
 
